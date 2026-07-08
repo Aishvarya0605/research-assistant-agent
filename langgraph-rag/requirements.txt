@@ -1,0 +1,13 @@
+langgraph 
+langchain 
+langsmith 
+langchain-google-genai 
+langchain-milvus 
+pymilvus 
+google-genai
+langchain_text_splitters
+langchain-mcp-adapters
+arxiv==1.4.8
+fastapi>=0.110
+uvicorn[standard]>=0.27
+sse-starlette>=2.0.0

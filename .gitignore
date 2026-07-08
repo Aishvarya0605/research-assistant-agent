@@ -1,0 +1,8 @@
+.vscode
+.env
+__pycache__
+*.pyc
+mcp-server/test_mcp_client.py
+.DS_Store
+paper_collection
+embeddings
